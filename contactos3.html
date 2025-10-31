@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF.8">
+    <meta name="viewport" content="width device-width, initial-scale=1.0">
+    <title>CONTACTOS</title>
+     <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>CONTACTOS</h1>
+    </header>
+
+    <article>
+        <h2>
+            <P>
+                Numeros telefonicos:
+             <ul>
+                  871 719 0866
+             </ul>
+             <ul> 871 719 0867
+             </ul>
+            </P>
+            <p>
+                Nos puedes vistar en nuestro horario 
+            </p>
+            <ul> Lunes a Viernes de 8:00 a.m a 7:00 p.m</ul>
+        </h2>
+            
+
+    </article>
+<style>
+
+/* ===== PALETA DE COLORES =====
+#0C2B4E (azul marino)
+#1A3D64 (azul medio)
+#1D546C (azul profundo)
+#F4F4F4 (blanco suave)
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F4F4F4;
+    color: #0C2B4E;
+    overflow-x: hidden;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, #0C2B4E, #1D546C);
+    color: #F4F4F4;
+    text-align: center;
+    padding: 80px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    animation: fadeDown 1.2s ease forwards;
+}
+
+header h1 {
+    font-size: 60px;
+    letter-spacing: 3px;
+    margin: 0;
+    text-transform: uppercase;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== ANIMACIONES HEADER ===== */
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+article {
+    max-width: 700px;
+    margin: 60px auto;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+    animation: fadeIn 1.5s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+article h2 {
+    color: #0C2B4E;
+    font-size: 28px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+article p {
+    font-size: 20px;
+    color: #1A3D64;
+    margin: 15px 0;
+}
+
+/* ===== LISTAS ===== */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    color: #1D546C;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+ul li {
+    background: #1A3D64;
+    color: #F4F4F4;
+    margin: 10px auto;
+    border-radius: 10px;
+    padding: 15px;
+    max-width: 400px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+ul li:hover {
+    background: #1D546C;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(12, 43, 78, 0.3);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 42px;
+    }
+
+    article {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+
+    article h2 {
+        font-size: 24px;
+    }
+
+    ul li {
+        font-size: 18px;
+    }
+}
+
+</style>
+</body>
+
+</html>

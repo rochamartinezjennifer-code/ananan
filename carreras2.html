@@ -1,0 +1,175 @@
+  <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF.8">
+    <meta name="viewport" content="width device-width, initial-scale=1.0">
+    <title>CARRERAS</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>CARRERAS</h1>
+    </header>
+
+    <article>
+        <h2>
+            <P>
+
+             <ul>
+                      <li><a href="#">Programacion</a></li>       
+                    <li><a href="#">Contabilidad</a></li>
+                    <li><a href="#">Administracion de Recursos Humanos </a></li>
+                    <li><a href="#">Refrigeracion y Climatizacion</a></li>
+                     <li><a href="#">Mantenimiento Industrial</a></li>       
+                    <li><a href="#">Robotica</a></li>
+                    <li><a href="#">Inteligencia Artificial (IA)</a></li>
+             </ul>
+            </P>
+        </h2>
+            
+
+    </article>
+<style>/* ===== Paleta de colores =====
+#0C2B4E (azul marino)
+#1A3D64 (azul medio)
+#1D546C (azul profundo)
+#F4F4F4 (blanco suave)
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F4F4F4;
+    color: #0C2B4E;
+    overflow-x: hidden;
+}
+
+/* ===== HEADER ===== */
+header {
+    height: 50vh;
+    background: linear-gradient(135deg, #0C2B4E, #1D546C);
+    color: #F4F4F4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+    animation: fadeDown 1.2s ease forwards;
+}
+
+header h1 {
+    font-size: 60px;
+    letter-spacing: 3px;
+    margin: 0;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.4);
+    animation: fadeUp 1.5s ease forwards;
+}
+
+/* Animaciones */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+article {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #FFFFFF;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    animation: fadeIn 1.3s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+article h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #0C2B4E;
+    margin-bottom: 20px;
+}
+
+/* ===== LISTA DE CARRERAS ===== */
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0 auto;
+    width: 80%;
+}
+
+ul li {
+    background: #1A3D64;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+ul li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(12, 43, 78, 0.3);
+}
+
+ul li a {
+    display: block;
+    text-decoration: none;
+    color: #F4F4F4;
+    font-weight: bold;
+    padding: 15px 20px;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+ul li a:hover {
+    background: #1D546C;
+    color: #FFFFFF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    header {
+        height: 40vh;
+    }
+
+    header h1 {
+        font-size: 42px;
+    }
+
+    article {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+
+    ul li a {
+        font-size: 18px;
+        padding: 12px;
+    }
+}
+</style>
+</body>
+
+</html>
